@@ -1,0 +1,42 @@
+SONIDOS DE TURNO DE NOCHE
+=========================
+
+Pon aquí tus archivos de sonido (.wav, .ogg o .mp3) con EXACTAMENTE estos nombres.
+El juego los usa solos al darle Play. Si falta alguno, se usa el sonido generado por código.
+No hace falta tocar ningún script.
+
+NOMBRE DEL ARCHIVO     QUÉ ES                                  QUÉ BUSCAR (en inglés da más resultados)
+---------------------  --------------------------------------  ----------------------------------------
+lluvia                 lluvia de fondo en los niveles (loop)  "rain window loop", "rain ambience"
+lluvia_menu            lluvia del menú (si no está, usa lluvia) "heavy rain street"
+ambiente               música o ambiente tenso (loop, opcional) "dark ambient loop", "suspense drone"
+musica_menu            música del menú (si no está, usa ambiente) "noir jazz loop", "detective music"
+trapeador              trapear el piso (loop)                 "mop floor", "wet mop scrubbing"
+esponja                fregar con esponja (loop)              "sponge scrub", "scrubbing"
+enjuagar               enjuagar en balde o lavabo             "water bucket splash", "rinse mop"
+recoger                acomodar objetos                       "pick up item", "object place"
+bolsa                  meter una prueba en la bolsa           "plastic bag rustle", "evidence bag"
+cuerpo                 cargar el cuerpo en la camioneta       "body drop", "heavy bag thud", "car trunk close"
+puerta_abrir           abrir una puerta                       "door creak open", "opening door"
+puerta_cerrar          cerrar una puerta                      "door close", "wooden door close"
+pasos, pasos2, pasos3  un paso cada uno (se alternan al caminar) "footstep wood", "footstep single"
+cuarto_listo           sonido de cuarto terminado al 100 %    "success chime", "task complete"
+sirena                 sirena del último minuto (loop)        "police siren loop"
+arresto                cuando te captura la policía           "police siren close", "police stop"
+trueno                 trueno del menú                        "thunder"
+menu_hover             pasar el mouse por un botón            "ui hover", "soft click"
+menu_click             hacer clic en un botón                 "ui click", "button click"
+
+Consejos
+- Los loops (lluvia, trapeador, esponja, sirena, ambiente, música) tienen que poder repetirse
+  sin corte. En Unity, selecciona el audio y marca "Load Type: Streaming" para las músicas largas.
+- Los sonidos cortos (pasos, recoger, bolsa, clic) mejor de menos de 1 segundo.
+- Si un sonido suena muy fuerte o bajo, ajústalo con Audacity (gratis) antes de ponerlo.
+- Usa sonidos con licencia CC0 o libre, y anota de dónde los sacaste en CREDITOS.txt
+  (al profe le va a gustar ver los créditos).
+
+Ya incluidos (versión 0.13): lluvia, lluvia_menu, trueno, trapeador, esponja, pasos (3), puerta_abrir,
+puerta_cerrar, cuerpo, bolsa, enjuagar, sirena, arresto, cuarto_listo y ambiente.
+Todavía generados por código: recoger, menu_click, menu_hover y musica_menu (usa ambiente).
+Si reemplazas uno, el juego usa el tuyo. Los volúmenes de cada archivo están en Scripts/Sfx.cs
+(tabla fileVolume): súbelos o bájalos ahí si algo suena muy fuerte o muy bajo.

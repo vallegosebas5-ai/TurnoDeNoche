@@ -1,0 +1,39 @@
+CRÉDITOS DE SONIDO — Turno de Noche
+Sonidos descargados de Pixabay (pixabay.com/sound-effects), licencia de contenido de Pixabay.
+Fueron recortados, mezclados en loop y nivelados para el juego.
+
+Archivo del juego          Sonido original (autor · id en Pixabay)
+-------------------------  ------------------------------------------------------------
+lluvia                     Rain and gutter (pluto13x · 640732)
+lluvia_menu, trueno        Rain, lightning, thunder (guillermoanaya · 121739)
+trapeador                  Swiffer mopping tile floor (freesound_community · 27759)
+esponja                    Mop a frying pan 3 (freesound_community · 37672)
+pasos, pasos2, pasos3      Walking boots (spinopel · 456411)
+puerta_abrir               Opening door (dragon-studio · 450444)
+puerta_cerrar              Close door (dragon-studio · 382723)
+cuerpo                     Car trunk closing (flutie8211 · 421362)
+bolsa                      Plastic bag rustling (freesound_community · 101254)
+enjuagar                   Water pouring out of bucket (freesound_community · 96841)
+sirena                     Police siren one loop (freesound_community · 104019)
+arresto                    8 police cars passing with sirens (freesound_community · 76576)
+cuarto_listo               UI success chime (soundshelfstudio · 513565)
+ambiente (y música menú)   Cinematic true crime tension 01 (openmindaudio · 488128)
+
+Generados para el juego (sin licencia de terceros):
+telefono_timbre            Timbre de teléfono viejo (sintetizado)
+telefono_descolgar         Clac de descolgar (sintetizado)
+telefono_colgar            Clac de colgar + tono de ocupado (sintetizado)
+
+Voz del Relojero (Resources/Voces):
+Generada con Piper TTS (MIT) y la voz es_ES "carlfm" (x_low), dataset de dominio público
+(carlfm01/my-speech-datasets). Procesada con filtro de teléfono: más grave, banda 320-3300 Hz,
+compresión y siseo de línea.
+
+Escena de arresto (0.20):
+golpe, caida, zumbido      Sintetizados para el juego (bastón, caída, zumbido de oídos y latidos)
+policia_alto, policia_radio  Voz Piper TTS "carlfm" (dominio público), más grave y con efecto de grito / radio
+
+Modelo del policía (Modelos/Policia.fbx): "Character (Type Male Police)" por LokitoBlu (Sketchfab),
+licencia CC BY 4.0: https://sketchfab.com/3d-models/character-type-male-police-f918c22225b0458095b833872e7c12ba
+Animación "Rifle Turn And Kick" de Mixamo (Adobe), reacomodada en Blender. Colores, escopeta y
+linterna agregados para el juego.

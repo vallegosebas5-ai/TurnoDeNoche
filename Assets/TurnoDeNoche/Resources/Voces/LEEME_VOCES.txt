@@ -1,0 +1,34 @@
+VOCES DE LA LLAMADA DEL RELOJERO
+================================
+Cada archivo es una frase. El número de archivo = el número de línea del subtítulo.
+Los textos están en el GameManager (campo "Intro Lines"): nivel 1 en el script, nivel 2 en
+Editor/LevelBuilder.cs (gm.introLines).
+
+¿Quieres grabar tu propia voz? Graba cada frase y guárdala con el MISMO nombre (wav, mp3 u
+ogg; borra el wav viejo para que no haya dos con el mismo nombre). El juego usa la duración del
+audio para el subtítulo, así que no importa si hablas más rápido o más lento.
+Si cambias un texto, cambia también el subtítulo en "Intro Lines".
+Si una frase no tiene audio, igual aparece el subtítulo con tiempo de lectura.
+
+NIVEL 1 · El contador
+ nivel1_01  ¿Señor Arce? No diga mi nombre. Me dicen el Relojero, y tengo un trabajo para usted.
+ nivel1_02  Calle Marina 14, departamento 3B. El dueño era contador. Ya no va a necesitar su departamento.
+ nivel1_03  La policía pasa a las 3:10. Tiene diez minutos. Ni uno más.
+ nivel1_04  El cuerpo está en el estudio. Cárgueselo al hombro con la E y llévelo a la puerta del cartel verde. Mi camioneta espera abajo.
+ nivel1_05  Casquillos, teléfonos, billeteras... Saque la bolsa con el 3 y guárdelo todo. No deje ni una prueba.
+ nivel1_06  La sangre del piso, con el trapeador. Paredes y muebles, con la esponja. Cuando se ensucien, enjuáguelos en un balde o en el fregadero.
+ nivel1_07  Lo que esté tirado o fuera de lugar, devuélvalo a su sitio. Tiene que parecer que aquí no pasó nada.
+ nivel1_08  Vaya cuarto por cuarto. Cuando uno esté al 100 %, pase al siguiente.
+ nivel1_09  Una cosa más. Si se va con menos del 90 % limpio, o deja el cuerpo, la policía lo va a estar esperando a usted.
+ nivel1_10  El pago, como siempre, en el sobre. Tic, tac.
+
+NIVEL 2 · La Gaviota
+ nivel2_01  Buen trabajo la otra noche, señor Arce. Tengo otro encargo.
+ nivel2_02  Restaurante La Gaviota, muelle 4. Una reunión de negocios terminó mal.
+ nivel2_03  Dos invitados no se van a ir caminando. Uno sigue sentado a su mesa, en el salón. El otro, en la cocina, contra la pared.
+ nivel2_04  Los dos van a mi camioneta: puerta trasera, por el depósito.
+ nivel2_05  El salón, la barra, la cocina: todo como un lunes por la mañana. Si guardó dinero, en la tablet hay herramientas que le pueden servir.
+ nivel2_06  La policía pasa a las 2:42. Noventa por ciento, ningún cuerpo, ninguna prueba. Ya conoce las reglas.
+ nivel2_07  Y señor Arce... no lea lo que no le corresponde. Tic, tac.
+
+Voz generada con Piper TTS + voz "carlfm" (dominio público). Ver Sonidos/CREDITOS.txt.

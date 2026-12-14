@@ -1,0 +1,492 @@
+TURNO DE NOCHE · VERSIÓN ALFA 0.26 PARA UNITY
+=============================================
+
+Novedades de la 0.26
+--------------------
+- NIVEL 3 «LA CASA DEL LAGO» (Nivel3_LaCasaDelLago.unity): la casa de campo del comisario
+  Ferrán, a las 2:00. Casa de dos pisos (16 x 12 m) con escalera, porche, camino de barro y un
+  muelle donde espera la camioneta. 11 minutos, 49 manchas, 12 pruebas, 9 objetos, 3 cuerpos
+  (el guardaespaldas en el living, el chofer en la cocina y Ferrán arriba, en su escritorio).
+  Paga $1300 base. Plano en Nivel3_plano.png.
+- MECÁNICAS NUEVAS (solo en el nivel 3):
+    · APAGÓN: la casa empieza sin luz; Tomás usa una linterna de mano. El tablero está en el
+      lavadero: E para subir la palanca.
+    · LOS CUERPOS GOTEAN: si cargas un cuerpo sin envolver deja gotas (manchas nuevas) cada
+      1,4 m. Mantén R mirando el cuerpo 6 s para envolverlo en una sábana, o compra Bolsas.
+    · BARRO: al pisar el camino de barro, los siguientes 14 pasos dejan huellas dentro de la
+      casa. El felpudo del porche limpia los zapatos (quédate un segundo), o compra Cubrebotas.
+    · SANGRE LAVADA: las 5 manchas ocultas CUENTAN para el 90 %. Sin linterna UV no se llega.
+    · CAJA FUERTE en el estudio: combinación de 4 cifras. Pista: el reloj de pared (está en
+      los tres niveles, siempre en las 3:06). Adentro está el documento 3.
+- TIENDA: dos objetos nuevos. Bolsas para cadáveres ($350) y Cubrebotas ($200). La tienda ahora
+  tiene dos columnas y marca con «RECOMENDADO» lo que sirve para el próximo trabajo.
+- RECOMENDACIONES: la llamada del Relojero ahora da pistas y consejos (qué comprar, dónde está
+  el tablero, cómo no dejar gotas ni huellas, la hora de la caja fuerte). En la pantalla de
+  inicio del nivel hay un panel «PARA ESTE TRABAJO» con lo recomendado de la tienda y las
+  habilidades (✔ si ya lo tienes). En la tablet, las habilidades recomendadas tienen punto dorado.
+  Nivel 2 recomienda linterna UV y trapeador; nivel 3: UV, bolsas, cubrebotas, carro, Espalda
+  fuerte, Sangre fría y Muñeca firme.
+- HISTORIA CONECTADA DESDE EL NIVEL 1:
+    · Nivel 1: el libro de cuentas ahora dice «Comisaría, favor (A. F.)», y al terminar la radio
+      dice que el comisario A. Ferrán ya llamó «robo» a lo del contador.
+    · Nivel 2: la caja de fósforos nombra a Ferrán; al terminar, el diario dice que Ferrán pidió
+      licencia y se fue a su casa del lago.
+    · Nivel 3: la carpeta roja «HORA CERO» (documento 3) con la lista de nombres... y el último
+      es el de Tomás. 10 líneas de voz nuevas para la llamada (Resources/Voces/nivel3_*.wav).
+- Las habitaciones ahora tienen altura (piso de abajo / piso de arriba) para las manchas, las
+  huellas y los mensajes.
+- IMPORTANTE: corre Turno de Noche > Construir todos los niveles (construye 1, 2 y 3 y los
+  agrega a Build Settings).
+
+
+Novedades de la 0.25
+--------------------
+- ARREGLO: la camioneta del menú (y otros modelos nuevos) salían todos blancos. Los modelos que
+  comparten materiales (vidrio, goma, cromo, piedra, hierro...) solo tomaban el color si el
+  material estaba anotado para ese mismo modelo; si no, usaban el primer color del modelo.
+  Ahora cada modelo tiene sus materiales anotados en Modelos/materiales.txt y el constructor
+  los busca por "modelo + material". Los modelos viejos quedan igual que antes.
+- IMPORTANTE: vuelve a correr Turno de Noche > Construir todos los niveles.
+
+
+Novedades de la 0.24
+--------------------
+- NIVEL 2, NO SE PODÍA PASAR DETRÁS DE LA BARRA: entre la punta de la barra y la pared quedaban
+  56 cm y Tomás necesita 60 (el radio del jugador es 0,30 m). La barra se corrió 45 cm hacia el
+  salón: ahora hay 1 m de paso junto a la pared (y sigue el paso del lado sur). Se movieron con
+  ella los taburetes, la mancha de la barra, las botellas, el casquillo y la caja de fósforos.
+- MENÚ NUEVO (fondo de la calle), todo modelado en Blender:
+    · Camioneta de Limpiezas Arce de verdad: cabina con parabrisas inclinado, pasaruedas,
+      ruedas con llanta, faros encendidos, luces traseras, espejos, puertas, baca en el techo y
+      el logo pintado a los dos costados.
+    · Un auto sedán estacionado más adelante con las luces prendidas.
+    · Fachada del edificio: ventanas con marco, alféizar y dintel (algunas con cortinas y luz),
+      balcones con barandas y macetas, aires acondicionados, escalera de incendio de 3 pisos,
+      cornisa arriba y moldura sobre la planta baja (de revoque).
+    · Planta baja: entrada del edificio con escalones, puertas dobles, marquesina y farolito;
+      vidriera del bar debajo del neón; locales con persianas metálicas y grafitis.
+    · Farol de calle con brazo curvo, contenedor de basura con bolsas, cordón de la vereda.
+  Si falta algún modelo, el menú vuelve a armar la calle vieja con cubos.
+- IMPORTANTE: vuelve a correr Turno de Noche > Construir todos los niveles.
+
+
+Novedades de la 0.23
+--------------------
+- MANCHA FLOTANDO EN LA COCINA: la mancha de esponja de la mesada estaba justo en el hueco al lado
+  de la cocina (el modelo de la cocina tiene un hueco de 1,24 m y el horno mide 0,76), así que
+  quedaba en el aire. Ahora está sobre la mesada (x 12,3).
+- Los dos huequitos a los costados del horno se llenaron con muebles angostos del mismo color
+  de la cocina (nivel 1 y nivel 2), así no se ve el vacío negro.
+- BAÑO MÁS LLENO (nivel 1), 10 modelos nuevos hechos en Blender:
+    · Lavarropas, estante alto con toallas dobladas, frascos, canasto y planta, y cesto de ropa
+      con ropa asomando (pared este).
+    · Mueble bajo con planta, jabón, vaso con cepillos y toalla (pared oeste, bajo el toallero).
+    · Cortina de ducha con barral colgado del techo, corrida sobre la bañera.
+    · Alfombras de baño (frente a la bañera y al lavabo), balanza, papelera, escobilla y
+      portarrollo con papel al lado del inodoro.
+  Ninguno tapa manchas, pruebas ni la puerta. Colores en Modelos/materiales.txt.
+- IMPORTANTE: vuelve a correr Turno de Noche > Construir todos los niveles.
+
+
+Novedades de la 0.22
+--------------------
+- EL POLICÍA ENTRA POR LA PUERTA: cuando te atrapan, la policía abre de golpe la puerta de
+  salida (si se ve desde donde estás) o la puerta más cercana que se vea, y el policía entra
+  caminando con la escopeta y la linterna, grita "¡Alto!", se para frente a Tomás y lo patea.
+  Si no hay ninguna puerta a la vista, aparece por detrás como antes, pero caminando.
+    · La puerta de salida ahora se abre (gira sobre su bisagra) y vuelve a su lugar al reintentar.
+- ARREGLO DEL TAMAÑO DEL POLICÍA: el modelo se re-exportó con la armadura limpia (escala 1, sin
+  giro), así que la animación ya no lo agranda ni lo achica. Además el juego controla al
+  arrancar la escena que la cabeza quede a ~1,5 m del piso y lo corrige si no.
+- El policía ya no desaparece de golpe: sus mallas se actualizan aunque Unity crea que están
+  fuera de cámara.
+- Animación nueva del policía: caminata con el arma en guardia (hecha en Blender sobre su
+  esqueleto) + la patada de Mixamo. Tiempos: caminata 0-1 s, guardia 1,033 s, golpe 1,7 s.
+- IMPORTANTE: vuelve a correr Turno de Noche > Construir todos los niveles.
+
+
+Novedades de la 0.21
+--------------------
+- POLICÍA NUEVO: el modelo de Sketchfab que conseguiste ("Character (Type Male Police)",
+  LokitoBlu, CC BY 4.0) con la animación de Mixamo "Rifle Turn And Kick".
+    · Colores de uniforme: camisa y gorra azul, pantalón azul oscuro, zapatos negros,
+      lentes oscuros (el FBX venía sin materiales).
+    · Escopeta con linterna en la mano; la luz que encandila a Tomás sale de la linterna.
+    · Animación reacomodada: espera apuntando mientras grita "¡Alto!" y patea justo en el
+      momento del golpe (2,1 s), de frente a Tomás.
+    · Se para a ~1,15 m para que la patada llegue justo a la cámara.
+- La ficha de CAPTURADO ahora dice "una patada lo tira al piso".
+- Crédito del modelo agregado en Resources/Sonidos/CREDITOS.txt.
+- IMPORTANTE: vuelve a correr Turno de Noche > Construir todos los niveles.
+
+
+Novedades de la 0.20
+--------------------
+- ESCENA DE ARRESTO EN PRIMERA PERSONA (cuando te atrapa la policía):
+    · Suenan las sirenas, Tomás se da vuelta y hay un policía con la linterna apuntándole a la
+      cara: "¡Alto! ¡Policía! ¡Manos donde pueda verlas!".
+    · El policía da un paso y le pega con el bastón: destello, la cámara se sacude, se le caen
+      las herramientas (y el cuerpo si lo llevaba al hombro) y cae al piso de costado.
+    · Desde el piso ve al policía parado arriba, con la linterna; zumbido de oídos, latidos y la
+      radio: "Central, sospechoso reducido". Parpadea y se apaga todo.
+    · Enter, Esc, Espacio o clic: saltar la escena.
+    · El policía aparece por detrás o por donde haya lugar (no dentro de una pared).
+  Modelo: Modelos/Policia.fbx (uniforme, gorra, bastón y linterna, animación "Golpe").
+  El constructor lo importa como animación Legacy solo. Si lo borras, la escena funciona igual
+  sin policía visible.
+- PANTALLA DE CAPTURADO NUEVA: foto de ficha con regla de estatura (silueta renderizada en
+  Blender) y el cartel con nombre, número y hora; sello CAPTURADO dentro de la foto; ficha de
+  detención en papel con nombre, hora, lugar, cargos, huellas, informe del oficial y "pruebas
+  en su contra" (los motivos). Botones nuevos.
+  Lugar de la ficha: campo "Arrest Place" del GameManager.
+- Sonidos nuevos: golpe, caida, zumbido, policia_alto, policia_radio.
+- IMPORTANTE: vuelve a correr Turno de Noche > Construir todos los niveles.
+
+
+Novedades de la 0.19
+--------------------
+- LLAMADA DEL RELOJERO AL EMPEZAR: al cargar un nivel suena el teléfono. El cliente que lo
+  contrató le habla a Tomás con voz y subtítulos: le dice dónde es el trabajo, cuánto tiempo
+  tiene, dónde están los cuerpos y cómo se juega (cargar al hombro con E, bolsa con 3,
+  trapeador 1 y esponja 2, enjuagar, ordenar, cuarto por cuarto, el 90 % y la policía).
+    · E / Espacio / clic: contestar y pasar a la siguiente frase.
+    · Enter o Esc: saltar la llamada.
+    · Si no contestas, contesta solo después de 3 timbres.
+    · Pantalla de llamada con el nombre, el tiempo de llamada y una onda que sigue la voz.
+    · Suena una vez por nivel en cada sesión. En la ficha del trabajo hay un botón
+      "REPETIR LLAMADA" (o tecla R) para escucharla de nuevo.
+  Voces en Resources/Voces (una por frase, ver LEEME_VOCES.txt para cambiarlas por tu voz).
+  Sonidos nuevos: telefono_timbre, telefono_descolgar y telefono_colgar.
+  Textos editables en el GameManager, campo "Intro Lines".
+- IMPORTANTE: vuelve a correr Turno de Noche > Construir todos los niveles.
+
+
+Novedades de la 0.18
+--------------------
+- EL CUERPO SE LLEVA AL HOMBRO: al levantarlo (E) se lo carga al hombro derecho, doblado en
+  la cadera, con las piernas colgando adelante y el torso por la espalda (pose hecha en
+  Blender con el esqueleto del modelo). Mirando al frente se ve su espalda en el borde
+  derecho; mirando hacia abajo se ven las piernas colgando. Al soltarlo queda acostado.
+  Posición ajustable en el componente Body (shoulderPos y shoulderYaw).
+  Modelo: Modelos/CadaverHombro.fbx (si lo borras, vuelve a arrastrarse por el piso).
+- Arreglo: la cámara activa el postproceso aunque ya tuviera los datos de URP.
+
+Novedades de la 0.17
+--------------------
+- CADÁVERES EN DISTINTAS POSES (posados en Blender con el esqueleto del modelo de Mixamo):
+    · Nivel 1, el contador: desplomado sobre su escritorio, sentado en su silla.
+    · Nivel 2, el guardaespaldas: echado hacia atrás en una silla de la mesa 5.
+    · Nivel 2, el comprador: sentado en el piso contra la pared de la cocina.
+  Al levantarlo (E) cambia al cuerpo acostado para arrastrarlo. Al reiniciar vuelve a su pose.
+  La silla tirada del estudio ahora va del otro lado del escritorio (silla de visitas).
+- IMAGEN: postproceso de URP en cada escena (tonemapping ACES, más contraste, colores menos
+  saturados, temperatura más fría, resplandor suave en neones y lámparas, viñeta y grano de
+  película) y antialiasing SMAA en las cámaras. Se ajusta en Editor/LevelBuilder.cs, función
+  Save (exposición, contraste, saturación, temperatura, resplandor, viñeta).
+- Heladera: la luz de adentro ya no quema todo de blanco.
+- Nivel 2: cartel de neón "La Gaviota" con letras y una gaviota, menos luz rosa sobre las
+  paredes, y botellas de licor en los dos estantes de la barra.
+- Cocinas: la cocina con horno ahora está en el hueco correcto de la mesada (debajo del
+  espacio de la campana, al lado de la pileta). En el otro hueco hay un lavavajillas.
+- HUD NUEVO: paneles oscuros redondeados con íconos y las tipografías del menú.
+    · Reloj con la hora de la escena y una barra que se vacía hasta que llega la policía.
+    · Orden de trabajo: limpieza (con la marca del 90 % mínimo), pruebas, objetos y cuerpos.
+    · Procedimiento del cuarto con casillas y el paso actual resaltado; lista de cuartos con
+      barras y un ícono rojo donde hay un cuerpo.
+    · Herramientas como ranuras con ícono y tecla; pistas con la tecla en un recuadro (E).
+    · Los controles se muestran al empezar y con la tecla H.
+
+Novedades de la 0.16
+--------------------
+- CADÁVERES REALES: se usa el modelo de Mixamo "Receiving CPR" (personaje Remy). Se congeló
+  la pose tirado boca arriba, se achicó a 1,78 m (venía al doble), la piel se puso más pálida y
+  tiene relieve (mapas de normales) en piel y ropa; el pelo usa transparencia recortada.
+  Cada cuerpo tiene la ropa de otro color para que no sean iguales.
+  Modelo: Modelos/Cadaver.fbx (si lo borras, vuelve el cuerpo con sábana).
+- Cargar un cuerpo: ahora lo ARRASTRAS por el piso tomándolo de los hombros. Ya no flota
+  atravesado delante de la cámara: solo lo ves si miras hacia abajo.
+- materiales.txt acepta una 7ª columna opcional: "recorte" (transparencia tipo pelo/hojas)
+  y/o "normal=archivo.png" (mapa de normales).
+
+Novedades de la 0.15
+--------------------
+- HILOS DEL TRAPEADOR QUE SE MUEVEN DE VERDAD: cada mechón se dobla como tela (la punta se
+  mueve más que la raíz), se queda atrás al caminar o girar, rebota cuando frenas, se sacude
+  al trapear y tiene una onda suave que baja por los hilos aunque estés quieto.
+  Se ajusta en Scripts/MopStrands.cs (stiffness, damping, drag, idleSway, waveAmount).
+  El constructor de niveles activa solo el "Read/Write" del modelo del trapeador.
+
+Novedades de la 0.14
+--------------------
+- MUEBLES QUE SE ABREN (mira la puerta o el cajón y presiona E):
+    · Heladera: puerta y freezer por separado, con estantes, comida y luz adentro.
+    · Ropero: dos puertas con ropa colgada y un cajón abajo.
+    · Mesita de luz: cajón con cosas adentro.
+    · Cocina nueva con horno: la puerta del horno baja.
+  Al reiniciar el nivel todo vuelve a cerrarse.
+- BALDE NUEVO: balde amarillo de limpieza con ruedas, escurridor y asa. El agua se ensucia igual.
+- VENTANAS NUEVAS: de guillotina, con dos hojas y vidrios divididos, cierre de bronce,
+  alféizar, barral con terminales y cortinas con pliegues y argollas. La del baño es de
+  vidrio esmerilado. El vidrio tiene un reflejo suave.
+- TRAPEADOR: las hebras ahora son 8 mechones que se balancean al caminar, girar y trapear.
+- NIVEL 2:
+    · El fregadero quedaba colgando en la punta de la mesada: ahora es una pileta doble de
+      acero con canilla, bien apoyada. Y en el hueco de la mesada hay una cocina con horno.
+    · La puerta del salón a la cocina se movió 2,6 m: ya no queda pegada a la barra.
+- NIVEL 1: también tiene la pileta nueva y una cocina con horno en el hueco de la mesada.
+
+Novedades de la 0.13 — SONIDOS REALES
+-------------------------------------
+- Se agregaron 17 sonidos (recortados, en loop y nivelados) en Resources/Sonidos:
+  lluvia del nivel (con canaleta), lluvia y truenos del menú, trapeador, esponja, 3 pasos
+  distintos que se alternan, puerta que suena distinto al abrir y al cerrar, golpe de maletero
+  al subir un cuerpo, bolsa de pruebas, agua al enjuagar, sirena del último minuto, patrullas
+  al arrestarte, campanita de cuarto al 100 % y música de tensión (en los niveles bajita y
+  también en el menú).
+- Cada sonido tiene su volumen ajustado (Scripts/Sfx.cs, tabla fileVolume).
+- Créditos de cada sonido en Resources/Sonidos/CREDITOS.txt.
+
+Novedades de la 0.12
+--------------------
+- CADA CUARTO CON SU PROCEDIMIENTO. Arriba a la izquierda ves el cuarto donde estás y sus pasos:
+    1. Sacar el cuerpo   2. Embolsar pruebas   3. Ordenar objetos
+    4. Trapear el piso   5. Fregar con esponja
+  El paso actual tiene una flecha amarilla. Cuando el cuarto llega al 100 % aparece
+  "✔ COCINA AL 100 %" con sonido y queda terminado. Abajo está la lista de todos los cuartos
+  con su porcentaje, y en rojo dice "· cuerpo" en el cuarto donde hay un cuerpo.
+  Nivel 1: Sala, Cocina, Baño, Pasillo, Dormitorio, Estudio. Nivel 2: Salón, Cocina, Depósito.
+- CAPTURADO. Si sales con menos del 90 % de limpieza, si dejas un cuerpo o si se acaba el
+  tiempo, llega la policía: luces rojas y azules, "¡ALTO! ¡POLICÍA!" y la pantalla de CAPTURADO
+  con la foto de ficha policial y los motivos. Antes de salir, la puerta te avisa si te van a
+  capturar.
+- La limpieza ahora cuenta solo las manchas visibles. Las manchas ocultas (linterna UV) son
+  un extra que hace falta para las 3 estrellas.
+- CUERPOS NUEVOS: modelo 3D de una persona bajo una sábana, con los zapatos asomando
+  (Modelos/CuerpoSabana.fbx). Nivel 1: en el estudio. Nivel 2: en el salón y en la cocina.
+- SONIDOS: pon tus sonidos en Assets/TurnoDeNoche/Resources/Sonidos con los nombres de
+  LEEME_SONIDOS.txt y el juego los usa solo. Nuevos sonidos: pasos, esponja, enjuagar,
+  bolsa, cuerpo, cuarto terminado y arresto (si no pones archivos, se generan por código).
+
+Novedades de la 0.11
+--------------------
+- PUERTAS: la hoja ahora llena todo el marco (antes medía 2,05 m y el hueco 2,15 m, por eso
+  quedaba una rendija arriba por donde se veía la luz del otro cuarto).
+- TRAPEADOR NUEVO (modelo 3D): palo de aluminio, mango azul con estrías y gancho, abrazadera
+  y 64 hebras de algodón. El palo entra desde abajo a la derecha, como si lo tuvieras en la
+  mano, y las hebras caen hacia el piso. Se siguen ensuciando y se limpian al enjuagar.
+- ESPONJA NUEVA (modelo 3D): amarilla con poros y lado verde de fibra, con bordes redondeados.
+- Modelos: Modelos/HerramientaTrapeador.fbx y Modelos/HerramientaEsponja.fbx
+  (si los borras, el juego vuelve a usar las herramientas simples).
+
+Novedades de la 0.10
+--------------------
+- PAREDES DECORADAS en los dos niveles: cuadros con marco (paisaje, mar, faro, retrato,
+  flores, ciudad, barco), ventanas con vista nocturna y cortinas, relojes de pared (todos
+  marcan las 3:06...), repisas con libros y plantas, calendario de noviembre, diplomas de
+  contador, un tablero de corcho con hilos rojos en el estudio, póster de cine, toallero,
+  extintores, tablero eléctrico, carteles (PROHIBIDO FUMAR, LAVARSE LAS MANOS, SALIDA con luz)
+  y la pizarra con el menú del día de La Gaviota.
+- ZÓCALOS Y MOLDURAS en todas las paredes; el salón de La Gaviota tiene revestimiento de madera.
+- DIVISIÓN DE CUARTOS ARREGLADA (nivel 1): la pared entre la sala y el dormitorio terminaba en
+  medio de la entrada del pasillo y quedaba como un poste. Ahora la sala tiene su puerta al
+  pasillo y el dormitorio su propia puerta desde la sala. La mesa de la cocina se movió para
+  que la puerta no choque.
+- ALMOHADA ARREGLADA: la cama ya trae sus almohadas y la que había que ordenar se metía dentro.
+  Ahora es un almohadón que va acostado en el extremo del sofá.
+- MENÚ NUEVO: título con tipografía, botones animados con sonido, orden de trabajo del
+  próximo nivel, fotos de cada nivel, fundido al entrar y salir, relámpagos con trueno,
+  logo de Limpiezas Arce en la camioneta, cartel de neón y charcos en la calle.
+- Texturas nuevas en Assets/TurnoDeNoche/Decor y fuentes (DejaVu, libres) en Fuentes/.
+  Hay que volver a usar "Turno de Noche > Construir todos los niveles".
+
+Novedades de la 0.9
+-------------------
+- PRUEBAS CON DISEÑO: cada prueba es ahora un modelo 3D con textura: casquillo, teléfono
+  roto, billetera, vaso con huellas, guante de cuero, llaves del auto, agenda, cuchillo,
+  encendedor de oro, botella rota, celular, sombrero, reloj de bolsillo y servilleta con
+  labial. Al mirarlas siguen brillando y se guardan con la bolsa (3) como antes.
+- DOCUMENTOS CON DISEÑO: la hoja de cuentas del contador y la caja de fósforos del Gaviota.
+- OBJETOS PARA ORDENAR con modelo: libros, botellas de vino/whisky y la olla.
+- PUERTAS ANIMADAS en todas las habitaciones (4 en el nivel 1, 3 en el nivel 2), con marco
+  y dintel. Mira la puerta y presiona E para abrirla o cerrarla. Siempre se abre hacia el
+  lado contrario a ti, suena la bisagra y también puedes abrirla cargando un cuerpo.
+  Al reiniciar el nivel vuelven a cerrarse.
+- Los modelos nuevos (22) están en Modelos/ y sus texturas en Modelos/Texturas/Prop_*.png.
+  Hay que volver a usar "Turno de Noche > Construir todos los niveles".
+
+Si una puerta aparece girada o fuera del marco: abre Editor/LevelBuilder.cs, busca DoorAt y
+  avísame; mientras tanto puedes borrar Modelos/Puerta.fbx y el juego usará una puerta simple.
+
+Novedades de la 0.8
+-------------------
+- BAÑO AMUEBLADO con tus modelos: inodoro, bañera antigua con patas, lavabo colgado con
+  mueble de madera (también sirve para enjuagar el trapeador y la esponja) y espejo redondo.
+  Los 4 modelos están a tamaño real, con sus texturas, en Assets/TurnoDeNoche/Modelos.
+
+Novedades de la 0.7
+-------------------
+- COLORES DE LOS MODELOS: cada modelo usa sus texturas originales (carpeta Modelos/Texturas
+  y la lista Modelos/materiales.txt). El constructor crea los materiales y los asigna solo.
+- PAREDES Y PISOS CON TEXTURA (generadas por código): papel tapiz, pisos de madera,
+  damero en la cocina, azulejos en el baño y salpicadero de la cocina, cemento en el
+  depósito, papel bordó en el restaurante y ladrillos en el menú.
+- TRAPEADOR Y ESPONJA ANIMADOS: se mueven al fregar, se balancean al caminar, suben al
+  cambiar de herramienta y se sumergen al enjuagar. El trapeador ahora tiene hebras.
+- Arreglado: la alfombra parpadeaba (estaba a la misma altura que el piso).
+
+Novedades de la 0.6
+-------------------
+- MODELOS 3D: el juego usa tus 28 modelos de Sketchfab (sofá, cama, barra, cocina, sillas,
+  mesas, heladera, horno, ropero, biblioteca, etc.). Están en Assets/TurnoDeNoche/Modelos.
+  Si falta algún FBX, el constructor pone un cubo del mismo tamaño y te avisa cuál falta.
+- NIVELES MÁS GRANDES:
+    Nivel 1 (20 x 14 m): sala, cocina en L, BAÑO nuevo, pasillo, dormitorio y el ESTUDIO
+      del contador. 35 manchas, 8 pruebas, 7 objetos fuera de lugar, 1 cuerpo. 10 minutos.
+    Nivel 2 (22 x 16 m): salón con 12 mesas, barra en L con taburetes, cocina y depósito.
+      34 manchas (4 ocultas), 10 pruebas, 8 objetos fuera de lugar, 2 cuerpos. 12 minutos.
+
+Si algún mueble sigue blanco: revisa que exista Assets/TurnoDeNoche/Modelos/Texturas con las
+  37 imágenes y Modelos/materiales.txt, y vuelve a construir.
+Si los muebles miran hacia la pared: en Editor/LevelBuilder.cs cambia ModelYawOffset a 180
+  y vuelve a construir.
+
+Novedades de la 0.5
+-------------------
+- ORDENAR: hay objetos fuera de lugar (sillas caídas, lámpara, libros, cuadro, almohada,
+  la mesa volcada, botellas, taburete, olla). Al mirarlos aparece una silueta verde
+  transparente donde van; con E vuelven a su lugar. Es OBLIGATORIO acomodarlos todos.
+- ESPONJA (tecla 2): las manchas de paredes, mesas, barra y mesadas solo se limpian con la
+  esponja; las del piso, con el trapeador (tecla 1). La bolsa pasa a la tecla 3.
+- AGUA: el trapeador y la esponja se ensucian al limpiar (barra debajo de cada herramienta).
+  Cuanto más sucios, menos limpian; al 100 % ya no limpian. Enjuágalos con E en:
+    Balde con agua: cerca, pero el agua se ensucia después de 4 usos.
+    Fregadero (cocina): agua limpia sin límite.
+- Tienda: nuevos Paños de microfibra (las herramientas se ensucian un 40 % más lento).
+
+Novedades de la 0.4
+-------------------
+- TABLET (tecla Tab en los niveles, o botón TABLET en el menú) con 3 pestañas:
+    HABILIDADES: árbol con 3 ramas (Limpieza, Fuerza, Instinto) y 12 habilidades.
+                 Se desbloquean con PUNTOS: 1 por cada estrella nueva, 1 al terminar
+                 un nivel por primera vez y 1 por cada documento secreto nuevo.
+                 «Reiniciar árbol» devuelve todos los puntos.
+    TIENDA:      herramientas que se pagan con dinero (ahora con el Carro de transporte).
+    EXPEDIENTE:  los casos y los documentos secretos que encontraste.
+- CUERPOS: cada nivel tiene cuerpos cubiertos con una sábana (nivel 1: 1, nivel 2: 2).
+    E para cargarlo, E para soltarlo, y E frente a la puerta de salida para subirlo
+    a la camioneta. Cargar un cuerpo te frena y ocupa las manos.
+    Es OBLIGATORIO subir todos los cuerpos para ganar el nivel.
+
+Novedades de la 0.3
+-------------------
+- Menú principal (escena MenuPrincipal, es la primera al abrir el juego):
+    CONTINUAR · NUEVA PARTIDA · NIVELES · TIENDA · OPCIONES · SALIR
+  De fondo, una calle nocturna con la camioneta de Limpiezas Arce, lluvia y un farol que parpadea.
+- Selector de niveles con estrellas y documentos de cada nivel (3 y 4: próximamente).
+- Tienda propia en el menú, con íconos, niveles de cada mejora y lo que te falta para comprarla.
+  (También se puede abrir desde el inicio y el final de cada nivel.)
+- Opciones: volumen, sensibilidad del mouse, pantalla completa y borrar partida.
+- En cada nivel, botón MENÚ PRINCIPAL al inicio, en la pausa y al final.
+
+
+Novedades respecto al MVP
+-------------------------
+- Nivel 2 «La Gaviota»: restaurante en el muelle, con manchas ocultas que solo se ven
+  con la linterna UV, 8 pruebas y un documento secreto nuevo.
+- Tienda de mejoras con el dinero de cada trabajo:
+    Trapeador ancho (3 niveles) · Zapatillas cómodas (2 niveles)
+    Linterna UV (tecla F) · Escáner de pruebas
+- Pago según las estrellas: 1★ = 70 % · 2★ = 100 % · 3★ = 130 % del pago del nivel.
+- Partida guardada: dinero, mejoras, estrellas, documentos y niveles desbloqueados.
+- Ya no hace falta cambiar "Active Input Handling": funciona con el Input System nuevo de Unity 6.
+
+
+Qué incluye
+-----------
+Assets/TurnoDeNoche/Scripts/
+  GameManager.cs       Tiempo, limpieza, pruebas, pantallas, tienda, pagos, guardado, sonido.
+  PlayerController.cs  Primera persona, herramientas, limpiar, recoger, mejoras, linterna UV.
+  MainMenu.cs          Menú principal, niveles y opciones.
+  TabletUI.cs          Tablet: habilidades, tienda y expediente.
+  Skills.cs            Árbol de habilidades y sus efectos.
+  Body.cs              Cuerpo que se carga y se sube a la camioneta.
+  Lore.cs              Textos de los casos y documentos secretos.
+  Messy.cs             Objeto fuera de lugar (silueta y acomodar).
+  Water.cs             Balde o fregadero para enjuagar.
+  Settings.cs          Opciones guardadas (volumen y sensibilidad del mouse).
+  GameInput.cs         Teclado y mouse (Input System nuevo o viejo, automático).
+  SaveData.cs          Guardado de la partida.
+  Shop.cs              Lista de mejoras y precios.
+  Stain.cs             Mancha (normal u oculta).
+  Evidence.cs          Prueba para la bolsa.
+  LoreDocument.cs      Documento secreto.
+  ExitDoor.cs          Puerta de salida.
+Assets/TurnoDeNoche/Editor/
+  LevelBuilder.cs      Construye los niveles desde el menú "Turno de Noche".
+
+
+Cómo actualizar tu proyecto (si ya tenías el MVP)
+--------------------------------------------------
+1. Cierra el Play si está activo.
+2. Copia la carpeta "Assets/TurnoDeNoche" de este zip encima de la tuya
+   y acepta reemplazar los archivos.
+3. Espera a que Unity compile (sin errores rojos en la Consola).
+4. Menú de arriba: Turno de Noche > Construir todos los niveles
+   Se crean MenuPrincipal, Nivel1_ElContador y Nivel2_LaGaviota, se agregan a
+   Build Settings en ese orden y queda abierto el menú principal.
+5. Pulsa Play: arranca en el menú.
+
+Si empiezas desde cero: crea un proyecto "3D" o "Universal 3D" en Unity 6
+y sigue los pasos 2 a 5.
+
+
+Controles
+---------
+W A S D ....... moverse            Shift ...... correr
+Mouse ......... mirar              Clic ....... limpiar (trapeador o esponja) / recoger (bolsa)
+E ............. recoger / acomodar / enjuagar / examinar / cargar o soltar un cuerpo / salir
+1 / 2 / 3 ..... trapeador / esponja / bolsa (o rueda del mouse)
+F ............. linterna UV (si la compraste)
+Tab ........... tablet (habilidades, tienda, expediente)
+M ............. sonido             Esc ........ pausa
+
+
+Cómo se juega la alfa
+---------------------
+0. En el menú principal: NUEVA PARTIDA.
+1. Nivel 1: gana el trabajo y cobra.
+2. En la pantalla final: TABLET para gastar puntos y dinero, luego SIGUIENTE NIVEL.
+3. Nivel 2: las manchas ocultas no son obligatorias (con 80 % alcanza), pero para
+   las 3 estrellas necesitas la linterna UV.
+Cada nivel tiene un documento secreto que adelanta la historia del Relojero.
+
+
+Menú "Turno de Noche"
+---------------------
+Construir menú principal / Construir nivel 1 / Construir nivel 2 / Construir todos los niveles
+Borrar partida guardada  (deja dinero y mejoras en cero; también hay un botón en el juego)
+
+Ojo: volver a construir un nivel lo crea de nuevo desde cero y se pierden los cambios
+hechos a mano en esa escena.
+
+
+Cómo modificarlo
+----------------
+- Tiempo, pago y textos de la llamada: selecciona "GameManager" en la escena.
+- Precios de la tienda: Shop.cs (lista Items).
+- Velocidad y sensibilidad del mouse: selecciona "Jugador (Tomás)".
+- Para volver una mancha oculta, marca "Hidden" en su componente Stain.
+
+
+Crear el .exe para Windows
+--------------------------
+File > Build Profiles (o Build Settings) > Windows > Build.
+El menú y los dos niveles ya están agregados en el orden correcto.
+
+
+Si algo falla
+-------------
+- Errores rojos en la Consola: copia el primero y envíalo.
+- La escena se ve rosa (URP): vuelve a usar "Construir todos los niveles".
+- El mouse no mueve la cámara: haz clic dentro de la ventana Game.
+- "Primero construye ese nivel": usa "Construir todos los niveles".
